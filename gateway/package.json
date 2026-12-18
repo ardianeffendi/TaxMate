@@ -1,0 +1,11 @@
+{
+  "name": "taxmate-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:prompt": "node ../scripts/build_prompt.mjs",
+    "test": "node --test",
+    "evals": "node ../scripts/run_evals.mjs"
+  }
+}

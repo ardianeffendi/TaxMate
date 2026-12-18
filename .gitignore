@@ -1,0 +1,10 @@
+.dart_tool/
+build/
+.flutter-plugins*
+*.g.dart
+node_modules/
+gateway/src/prompt.generated.mjs
+.env
+.dev.vars
+*.keystore
+key.properties
